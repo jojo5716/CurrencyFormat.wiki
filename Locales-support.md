@@ -1,1 +1,1 @@
-currency-format.js locales support
+List of all locale that currency-format.js support
