@@ -1,1 +1,0 @@
-List of all locale that currency-format.js support
