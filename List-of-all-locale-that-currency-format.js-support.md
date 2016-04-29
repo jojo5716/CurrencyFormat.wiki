@@ -1,5 +1,6 @@
 Version: 0.0.1
 ***
+## Currency format
 <table>
 <thead>
    <tr>
